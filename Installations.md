@@ -2,4 +2,6 @@
 1. flutter
 2. vscode
 
-`/fluuer`
+`/fluuer
+npm install
+`
